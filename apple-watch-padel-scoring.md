@@ -14,6 +14,12 @@ PadelWrist supports standard padel games, sets and tie-breaks. The app tracks th
 
 If a point is entered incorrectly, undo and correction controls let you fix it quickly and continue.
 
+## Coming in PadelWrist 2.4
+
+The redesigned scoreboard gives each team a larger area to tap. The serving team's score panel has a white outline, and prompts such as game point and match point sit near the clock where space allows. Standard Match shows games by set, while Fixed Points shows progress towards the total.
+
+[Read the 2.4 release preview →](https://padelwrist.com/whats-new/#v2-4)
+
 ## Meet Match Assistant in version 1.8
 
 Match Assistant helps you keep track of who serves and when to switch ends during a padel match. When play begins, the Watch can show who should serve first. As points, games and tie-breaks progress, it can prompt the next server or remind you to change ends.

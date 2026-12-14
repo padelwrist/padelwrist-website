@@ -1,6 +1,26 @@
 # What's New
 
-Explore every PadelWrist release, from our first Apple Watch padel scorekeeper to the latest improvements for players, clubs and tournament hosts. Browse the updates in reverse chronological order.
+See what's coming in PadelWrist 2.4 and browse previous updates for players, clubs and tournament hosts.
+
+Release preview · Apple Watch
+
+## Version 2.4
+
+PadelWrist 2.4 redesigns live scoring on Apple Watch so you can read the score at a glance and get back to the next point.
+
+- Larger, full-panel tap targets make it easier to add a point for either team.
+
+- A set-by-set table in Standard Match shows each team's games and highlights the current set.
+
+- A clear progress bar in Fixed Points shows points played against the match target.
+
+- A white outline highlights the serving team, with clearer prompts for the next server, game point and match point.
+
+- The redesigned Match Complete screen makes final scores easier to scan and gives Play Again and the other match actions consistent, easy-to-tap controls.
+
+Version 2.3 is currently available on the App Store.
+
+[Explore Apple Watch scoring →](https://padelwrist.com/apple-watch-padel-scoring/) · [Play Again guide →](https://padelwrist.com/play-again-padel-match/)
 
 Latest release · 22 November 2026
 
