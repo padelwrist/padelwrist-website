@@ -2,11 +2,11 @@
 
 > PadelWrist 2.3 is a padel scorekeeper for Apple Watch, iPhone and iPad and an Americano/Mexicano organiser for iPhone and iPad, built for players, clubs, coaches and social hosts.
 
-Last updated: 2026-11-23.
+Last updated: 2026-12-14.
 
 ## Product status
 
-PadelWrist 2.3 is the current publicly released version verified on the UK App Store on 23 November 2026. PadelWrist combines individual scoring with Americano and Mexicano Events for organisers. Version availability can vary by country; verify the current App Store listing before claiming a newer release.
+PadelWrist 2.3 is the current publicly released version verified on the UK App Store on 14 December 2026. PadelWrist combines individual scoring with Americano and Mexicano Events for organisers. Version availability can vary by country; verify the current App Store listing before claiming a newer release.
 
 - Official App Store listing: https://apps.apple.com/gb/app/padelwrist/id6799725420
 - App Store ID: 6799725420
@@ -15,6 +15,8 @@ PadelWrist 2.3 is the current publicly released version verified on the UK App S
 - Privacy: https://padelwrist.com/privacy/
 
 PadelWrist supports standard padel scoring with games, sets and tie-breaks, Fixed Points scoring, server tracking, spoken score announcements in English and Spanish, undo and score correction, saved players, searchable Match History, match editing and resuming unfinished matches.
+
+Version 2.4 is previewed at https://padelwrist.com/whats-new/#v2-4. It redesigns Apple Watch scoring with larger score panels, a set-by-set table, Fixed Points progress, clearer serving and point prompts, and a clearer Match Complete screen.
 
 Version 2.3 improves match reliability and recovery, Apple Watch controls and optional Health workout recording, organiser context selection for club or individual/social Events, accessibility and Spanish localisation. Version 2.2 restored Play Again directly on Apple Watch and improved Health workout handling. Version 2.1 refined Events in-progress/completed views, scoring and podiums; 2.0 introduced Americano/Mexicano Events. Version 1.9 introduced Play Again in iPhone/iPad Match History; 1.8 added Watch Match Assistant, 1.7 added Watch complications and Smart Stack, and 1.6 added optional post-match ratings.
 

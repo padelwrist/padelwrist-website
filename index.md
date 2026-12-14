@@ -4,7 +4,7 @@ Score every match on Apple Watch, iPhone and iPad. PadelWrist 2.3 includes smoot
 
 [Get PadelWrist](https://apps.apple.com/gb/app/padelwrist/id6799725420) [Explore Clubs](https://padelwrist.com/clubs/)
 
-PadelWrist 2.3 is available now · [Explore player features](https://padelwrist.com/players/) · Americano and Mexicano Events
+PadelWrist 2.3 is available now · [Preview 2.4 for Apple Watch](https://padelwrist.com/whats-new/#v2-4)
 
 One sport. Two ways to play.
 
@@ -56,7 +56,7 @@ Built for the whole match
 
 During play, the score stays simple and immediate. Before and after, iPhone and iPad take over setup, searchable Match History, Insights, player analysis, notes and sharing. Each device does the job it is best at.
 
-**Set up on iPhone.** Players, format and match details are ready before the first serve. **Score from your wrist.** The live interaction stays fast enough to disappear between rallies. **Choose the rules that suit your match.** Set up a Standard Match with the scoring format agreed before play.
+**Set up on iPhone.** Players, format and match details are ready before the first serve. **Score on Apple Watch.**[See the redesigned scoreboard in 2.4](https://padelwrist.com/whats-new/#v2-4) . **Choose the rules that suit your match.** Set up a Standard Match with the scoring format agreed before play.
 
 Designed for each screen
 

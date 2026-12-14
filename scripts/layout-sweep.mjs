@@ -94,7 +94,7 @@ try {
         if (!data.heading) issues.push('Missing main H1');
         if (data.badBullets.length) issues.push('Split flex-layout bullet(s): ' + data.badBullets.join(' | '));
         if (pathname === '/whats-new/') {
-          if (data.release.length !== 14) issues.push('Expected 14 release entries, found ' + data.release.length);
+          if (data.release.length !== 15) issues.push('Expected 15 release entries, found ' + data.release.length);
           if (data.release.some((r) => !r.summary || !r.list || !r.links)) issues.push('Inconsistent release article structure');
           if (JSON.stringify(data.jumpIds) !== JSON.stringify(data.release.map((r) => r.id))) issues.push('Release navigation mismatch');
           const widths = data.release.map((r) => r.width).filter(Number.isFinite);

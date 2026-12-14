@@ -88,7 +88,7 @@ for (const [viewportName, width, height] of viewports) {
     if (pageName === 'whats-new') {
       const versionIds = await page.locator('.release-entry[id]').evaluateAll(sections => sections.map(section => section.id));
       const jumpIds = await page.locator('.release-index a[href^="#"]').evaluateAll(links => links.map(link => link.getAttribute('href').slice(1)));
-      if (versionIds.length !== 14 || JSON.stringify(versionIds) !== JSON.stringify(jumpIds)) {
+      if (versionIds.length !== 15 || JSON.stringify(versionIds) !== JSON.stringify(jumpIds)) {
         throw new Error('What\'s New release structure or jump navigation is incomplete');
       }
       const latest = page.locator('.release-entry--latest');
