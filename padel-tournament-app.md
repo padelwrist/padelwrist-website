@@ -2,11 +2,11 @@
 
 From the player list to the last result, your club social should not depend on a spreadsheet, a group chat and somebody remembering which court is next.
 
-## PadelWrist 2.3 for padel organisers
+## PadelWrist 2.4 for padel organisers
 
-PadelWrist 2.3 combines individual match scoring with Americano and Mexicano Events for clubs, coaches and tournament hosts, including an optional club or social organiser choice.
+PadelWrist 2.4 combines individual match scoring with Americano and Mexicano Events for clubs, coaches and tournament hosts, including an optional club or social organiser choice.
 
-[Explore what is new in 2.3 →](https://padelwrist.com/whats-new/#v2-3)
+[Explore what is new in 2.3 →](https://padelwrist.com/whats-new/#v2-4)
 
 ## What does a padel tournament organiser actually need?
 
@@ -50,7 +50,7 @@ Nothing about a club tournament should complicate your own game. PadelWrist cont
 
 ## Keep the score. Run the social.
 
-PadelWrist combines wrist-first individual padel scoring with Americano and Mexicano tournament organisation on iPhone and iPad in PadelWrist 2.3.
+PadelWrist combines wrist-first individual padel scoring with Americano and Mexicano tournament organisation on iPhone and iPad in PadelWrist 2.4.
 
 [Explore PadelWrist on the App Store →](https://apps.apple.com/gb/app/padelwrist/id6799725420)
 

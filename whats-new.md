@@ -1,8 +1,8 @@
 # What's New
 
-See what's coming in PadelWrist 2.4 and browse previous updates for players, clubs and tournament hosts.
+See what's in PadelWrist 2.4 and browse previous updates for players, clubs and tournament hosts.
 
-Release preview · Apple Watch
+Latest release · Apple Watch
 
 ## Version 2.4
 
@@ -18,11 +18,11 @@ PadelWrist 2.4 redesigns live scoring on Apple Watch so you can read the score a
 
 - The redesigned Match Complete screen makes final scores easier to scan and gives Play Again and the other match actions consistent, easy-to-tap controls.
 
-Version 2.3 is currently available on the App Store.
+Version 2.4 is available now on the App Store for Apple Watch, iPhone and iPad.
 
 [Explore Apple Watch scoring →](https://padelwrist.com/apple-watch-padel-scoring/) · [Play Again guide →](https://padelwrist.com/play-again-padel-match/)
 
-Latest release · 22 November 2026
+22 November 2026 · Scoring and reliability
 
 ## Version 2.3
 
@@ -340,7 +340,7 @@ The first public release established PadelWrist as a native Apple Watch-first pa
 
 ## Get the latest PadelWrist
 
-Download PadelWrist 2.3 for Apple Watch, iPhone and iPad. Score a match, use Play Again or organise Americano and Mexicano Events on iPhone and iPad.
+Download PadelWrist 2.4 for Apple Watch, iPhone and iPad. Score a match, use Play Again or organise Americano and Mexicano Events on iPhone and iPad.
 
 [View on the App Store](https://apps.apple.com/gb/app/padelwrist/id6799725420)
 

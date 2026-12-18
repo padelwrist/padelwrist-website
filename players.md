@@ -10,7 +10,7 @@ One match, less distraction
 
 ## Everything you need around the rally.
 
-From the first serve to your next rematch, PadelWrist combines fast scoring with useful results. PadelWrist 2.3 also refines Apple Watch controls, match recovery and accessibility, while Events remains available for organisers on iPhone and iPad.
+From the first serve to your next rematch, PadelWrist combines fast scoring with useful results. PadelWrist 2.4 introduces larger Apple Watch score panels, clearer serving guidance and a redesigned Match Complete screen, while Events remains available for organisers on iPhone and iPad.
 
 01 · DURING PLAY
 
@@ -92,6 +92,6 @@ Yes. Use Play Again from Match History on iPhone and iPad, or directly on Apple 
 
 Can clubs use PadelWrist for tournaments?
 
-PadelWrist 2.3 includes Americano and Mexicano Events for clubs and tournament hosts on iPhone and iPad. Events were introduced in 2.0 and improved in later releases. [Explore Clubs](https://padelwrist.com/clubs/) .
+PadelWrist 2.4 includes Americano and Mexicano Events for clubs and tournament hosts on iPhone and iPad. Events were introduced in 2.0 and improved in later releases. [Explore Clubs](https://padelwrist.com/clubs/) .
 
 Canonical HTML: https://padelwrist.com/players/

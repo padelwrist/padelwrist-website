@@ -8,7 +8,7 @@ PadelWrist is live on the Apple App Store: https://apps.apple.com/gb/app/padelwr
 
 App Store ID: `6799725420`.
 
-**Version 2.3 is available on the UK App Store, independently verified 23 November 2026.** It improves Watch/iPhone scoring and recovery, Apple Health workout reliability, direct Apple Watch Play Again, organiser choices for club or individual/social Events, layout consistency and accessibility. Version 2.2 restored direct Watch Play Again, 2.1 refined Events, and 2.0 introduced native Americano/Mexicano tournament organisation. Earlier releases added Match History Play Again (1.9), Match Assistant (1.8), Watch complications (1.7) and rating prompts (1.6). Preserve individual scoring on Apple Watch and event administration on iPhone/iPad. Confirm future version claims against the public App Store listing.
+**Version 2.4 is released, confirmed by the publisher on 18 December 2026.** It redesigns Apple Watch scoring with larger full-panel tap targets, a set-by-set games table, Fixed Points progress, a white serving outline, clearer point prompts and a redesigned Match Complete screen. Version 2.3 improved Watch/iPhone scoring and recovery, Apple Health workout reliability, direct Apple Watch Play Again, organiser choices for club or individual/social Events, layout consistency and accessibility. Version 2.2 restored direct Watch Play Again, 2.1 refined Events, and 2.0 introduced native Americano/Mexicano tournament organisation. Earlier releases added Match History Play Again (1.9), Match Assistant (1.8), Watch complications (1.7) and rating prompts (1.6). Preserve individual scoring on Apple Watch and event administration on iPhone/iPad. Confirm future version claims against the public App Store listing.
 
 ## Audience
 
@@ -54,7 +54,7 @@ The website should make four ideas obvious:
 - Local-first scoring during temporary device disconnection.
 - No PadelWrist account required.
 
-PadelWrist Events was introduced in version 2.0 and is available in the current 2.3 release. Organisers manage Americano and Mexicano player rosters, courts, fixed-point targets, proposed draws, published rounds, official scores and corrections, resting-player points, withdrawals, final standings and podium on iPhone/iPad. Participants follow published event fixtures, assignments and standings through a code or link with read-only access. The organiser device remains authoritative and works local-first; shared updates require connectivity. Version 2.3 adds an optional club versus individual/social organiser choice; no user location permission is required for it. No court booking, payments, paid club subscription, live web tournament administration or Watch tournament organiser is implied.
+PadelWrist Events was introduced in version 2.0 and is available in the current 2.4 release. Organisers manage Americano and Mexicano player rosters, courts, fixed-point targets, proposed draws, published rounds, official scores and corrections, resting-player points, withdrawals, final standings and podium on iPhone/iPad. Participants follow published event fixtures, assignments and standings through a code or link with read-only access. The organiser device remains authoritative and works local-first; shared updates require connectivity. Version 2.3 adds an optional club versus individual/social organiser choice; no user location permission is required for it. No court booking, payments, paid club subscription, live web tournament administration or Watch tournament organiser is implied.
 
 ## New website content
 
@@ -67,7 +67,7 @@ PadelWrist Events was introduced in version 2.0 and is available in the current 
 - `/padel-tournament-organiser-checklist/`: organiser education, practical scoring examples and transparent rules.
 - `/players/`: purpose-built released-app landing page for players, with Apple Watch, iPhone/iPad, live scoring, Play Again, History and Insights.
 - `/clubs/`: top-level clubs and tournament hosts landing page, explaining their needs and directing to the Events product preview.
-- `/events/`: a current 2.3 product page under Clubs, with organiser setup, optional club/social context, players/courts, round-by-round flow, sharing, standings and host feedback. Illustrations remain explicitly marked examples. Score corrections are a minor supporting detail, not a headline selling point.
+- `/events/`: a current 2.4 product page under Clubs, with organiser setup, optional club/social context, players/courts, round-by-round flow, sharing, standings and host feedback. Illustrations remain explicitly marked examples. Score corrections are a minor supporting detail, not a headline selling point.
 - `/americano-vs-mexicano-padel/`: comparison of partner rotations, pairing rules, fixed-point totals and organiser decisions.
 - `/padel-tournament-score-corrections/`: practical advice on correcting official scores, approval, rank recalculation, stable Mexicano fixtures and connectivity conflicts.
 

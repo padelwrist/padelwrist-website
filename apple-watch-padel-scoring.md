@@ -1,6 +1,6 @@
 # Keep score from your wrist.
 
-Score each point quickly on Apple Watch. PadelWrist 2.3 includes Match Assistant for serving and changes of ends, Play Again for a quick rematch and refined controls. iPhone keeps the match visible and Insights help you learn afterwards.
+Score each point quickly on Apple Watch. PadelWrist 2.4 brings larger score panels, a clearer serving outline, set-by-set games and Fixed Points progress, alongside Match Assistant and Play Again. iPhone keeps the match visible and Insights help you learn afterwards.
 
 ## Why score padel on Apple Watch?
 
@@ -14,11 +14,11 @@ PadelWrist supports standard padel games, sets and tie-breaks. The app tracks th
 
 If a point is entered incorrectly, undo and correction controls let you fix it quickly and continue.
 
-## Coming in PadelWrist 2.4
+## New in PadelWrist 2.4
 
 The redesigned scoreboard gives each team a larger area to tap. The serving team's score panel has a white outline, and prompts such as game point and match point sit near the clock where space allows. Standard Match shows games by set, while Fixed Points shows progress towards the total.
 
-[Read the 2.4 release preview →](https://padelwrist.com/whats-new/#v2-4)
+[Read the 2.4 release notes →](https://padelwrist.com/whats-new/#v2-4)
 
 ## Meet Match Assistant in version 1.8
 
