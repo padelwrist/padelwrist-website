@@ -1,10 +1,10 @@
 # For every match. And every matchday.
 
-Score every match on Apple Watch, iPhone and iPad. PadelWrist 2.4 brings larger Apple Watch score panels, clearer serving guidance and easier-to-read results, alongside Americano/Mexicano Events for clubs and social hosts.
+Score padel on Apple Watch, iPhone and iPad. Social Play in PadelWrist 2.5 lets you score a session across multiple games, rotate partners and follow individual standings on iPhone and iPad.
 
 [Get PadelWrist](https://apps.apple.com/gb/app/padelwrist/id6799725420) [Explore Clubs](https://padelwrist.com/clubs/)
 
-PadelWrist 2.4 is available now · [Explore 2.4 for Apple Watch](https://padelwrist.com/whats-new/#v2-4)
+[See what’s new in PadelWrist 2.5](https://padelwrist.com/whats-new/#v2-5)
 
 One sport. Two ways to play.
 
@@ -40,7 +40,7 @@ Prepare an Americano or Mexicano with player rosters, smart pairings, court assi
 
 [Explore Events for organisers](https://padelwrist.com/clubs/)
 
-PadelWrist 2.4 combines individual scoring with Americano and Mexicano tournament organisation for clubs, coaches and social hosts.
+Play individual matches, run a single-court Social Play session or organise an Americano or Mexicano event.
 
 Why PadelWrist
 
@@ -74,11 +74,11 @@ Bigger canvas **iPad**
 
 Use more space for tournament rosters, court assignments and standings alongside match setup, history and analysis.
 
-Latest release · PadelWrist 2.4
+Latest release · PadelWrist 2.5
 
-## Better matches. Better matchdays.
+## Social Play
 
-Version 2.4 brings a redesigned Apple Watch scoreboard with larger tap targets, clearer serving guidance, set-by-set scores and a more readable Match Complete screen.
+Keep a casual session moving on iPhone and iPad. Pick or rotate the teams, score points or record the winner, and see who’s on court next.
 
 For players **Keep scoring from Apple Watch.**
 
@@ -92,7 +92,7 @@ Build a roster, set courts and point targets, review pairings, enter results and
 
 Share published fixtures and standings by code or link while the organiser retains control of official scores.
 
-[What's new in 2.4](https://padelwrist.com/whats-new/#v2-4)
+[What's new in 2.5](https://padelwrist.com/whats-new/#v2-5)
 
 For clubs, coaches and social hosts
 
@@ -176,11 +176,11 @@ Can PadelWrist record a padel workout?
 
 Yes. When scoring on Apple Watch, you can optionally record a workout in Apple Health. Workout recording is not required to keep score.
 
-PadelWrist 2.4 · Players & Events
+PadelWrist · Players & Events
 
 ## Score the match. Learn from it.
 
-Score from your wrist or organise a social tournament on iPhone and iPad with the latest PadelWrist 2.4.
+Score from your wrist or organise a social tournament on iPhone and iPad with PadelWrist.
 
 [Download on the App Store](https://apps.apple.com/gb/app/padelwrist/id6799725420)
 
