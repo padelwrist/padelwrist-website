@@ -1,8 +1,26 @@
 # What's New
 
-See what's in PadelWrist 2.4 and browse previous updates for players, clubs and tournament hosts.
+See what's in PadelWrist 2.5 and browse previous updates for players, clubs and tournament hosts.
 
-Latest release · Apple Watch
+Latest release · Social Play
+
+## Version 2.5
+
+PadelWrist 2.5 introduces Social Play on iPhone and iPad. Score a session across multiple games, rotate partners and see how each player did.
+
+- Choose traditional padel scoring, play to a points target, or simply record the winner.
+
+- Pick the teams yourself, shuffle the pairings or let the winning pair stay on when a pair is waiting to play.
+
+- See who plays next and follow each player’s wins, losses and win percentage as teams change.
+
+- Search your saved players when setting up Social Play or adding players to an Americano or Mexicano event.
+
+- Switch between Events and History views more reliably, and clear personal match history from Settings while keeping saved players and preferences.
+
+[Explore player features →](https://padelwrist.com/players/) · [Explore Americano and Mexicano Events →](https://padelwrist.com/events/)
+
+18 December 2026 · Apple Watch
 
 ## Version 2.4
 
@@ -18,7 +36,7 @@ PadelWrist 2.4 redesigns live scoring on Apple Watch so you can read the score a
 
 - The redesigned Match Complete screen makes final scores easier to scan and gives Play Again and the other match actions consistent, easy-to-tap controls.
 
-Version 2.4 is available now on the App Store for Apple Watch, iPhone and iPad.
+Version 2.4 redesigned the Apple Watch scoreboard.
 
 [Explore Apple Watch scoring →](https://padelwrist.com/apple-watch-padel-scoring/) · [Play Again guide →](https://padelwrist.com/play-again-padel-match/)
 

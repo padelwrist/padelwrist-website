@@ -76,6 +76,12 @@ Spend less time remembering the score and more time enjoying the game. PadelWris
 
 [Download on the App Store](https://apps.apple.com/gb/app/padelwrist/id6799725420)
 
+## Social Play for your next court booking
+
+Run a session on iPhone or iPad. Choose traditional scoring, play to a points target or record the winner. Pick or rotate the pairs, see who’s up next and follow individual standings.
+
+[Explore Social Play in 2.5 →](https://padelwrist.com/whats-new/#v2-5)
+
 ## Player questions.
 
 Can I score padel matches on Apple Watch?
